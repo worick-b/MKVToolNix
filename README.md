@@ -1,11 +1,11 @@
-# MKVMerge 57.0.0 for Android ARMv8 & ARMv7
+# MKVMerge 57.0.0 for Android
 ~Baby Don’t Hurt Me
 
 ## Features
 
 - **Static, Offline & Ready-to-Package:**
   * Compiled with static dependencies (`libc++_static`, `libogg`, `libvorbis`, `fmt`, `pugixml`, `pcre2`) and no Qt/GUI overhead (`--disable-qt`)
-  * Packaged as a standalone PIE executable (`libmkvmerge.so`) for `arm64-v8a` and `armeabi-v7a` (Android API 28+)
+  * Packaged as a standalone PIE executable (`libmkvmerge.so`) for `arm64-v8a` and `armeabi-v7a` (API 28+)
   * Runs directly via CLI / `ProcessBuilder` on Android without requiring root access
 - **Fast Matroska (MKV) Muxing & Track Management:**
   * Remux video, audio, subtitles, chapters, and attachments into `.mkv` containers
